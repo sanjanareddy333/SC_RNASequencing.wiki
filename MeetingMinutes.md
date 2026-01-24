@@ -1,6 +1,6 @@
 Welcome to the SC_RNASequencing MeetingMinutes!
 
-## Date: Jan 23
+###  Date: Jan 23
 
 ## Things discussed:
 
