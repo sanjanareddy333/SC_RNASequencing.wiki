@@ -10,10 +10,8 @@ Discussed next analysis steps to improve interpretability of PCA clustering and 
 
 ## Things I have to do (Sanjana):
 
-Do this DE before working on figuring out how to use female PC1/2 to do PCA for males? - DONE(FEMALE_ITS2_DE_ANALYSIS FOLDER)
-WT vs Rev
-Rev vs RRAC
-WT vs RRAC
+Do this DE before working on figuring out how to use female PC1/2 to do PCA for males? - **DONE**(**FEMALE_ITS2_DE_ANALYSIS FOLDER**
+WT vs Rev, Rev vs RRAC, WT vs RRAC)
 
 Create Venn diagrams with counts and list the top 10 genes for the left, middle, and right overlaps.
 
