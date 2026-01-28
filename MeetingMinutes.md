@@ -15,7 +15,7 @@ WT vs Rev, Rev vs RRAC, WT vs RRAC)
 
 Create Venn diagrams with counts and list the top 10 genes for the left, middle, and right overlaps. **DONE**
 
-Use only female-filtered PC1 and PC2 genes to plot both male and female samples.
+Use only female-filtered PC1 and PC2 genes to plot both male and female samples.(Need to make changes)
 
 For PCA ellipses, perform unbiased clustering using K-means, and include unknown samples.
 
