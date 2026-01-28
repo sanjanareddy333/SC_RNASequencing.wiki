@@ -36,3 +36,11 @@ Unknown: 318, 45-3A, 45-3B, UKA, UKB1, UKB2, UKB3
 ## Things Streeter will do:
 
 Send a note to Jen: Female-filtered PC1 gene heatmaps by treatment appear the most cohesive. RRAC samples show expression patterns similar to WT for top genes, with distinct or novel expression patterns among lower-ranked genes.
+
+
+
+###  Date: Jan 23
+
+## Things discussed:
+
+Went through the 
