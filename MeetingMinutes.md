@@ -13,19 +13,13 @@ Discussed next analysis steps to improve interpretability of PCA clustering and 
 Do this DE before working on figuring out how to use female PC1/2 to do PCA for males? - **DONE**(**FEMALE_ITS2_DE_ANALYSIS FOLDER**
 WT vs Rev, Rev vs RRAC, WT vs RRAC)
 
-Create Venn diagrams with counts and list the top 10 genes for the left, middle, and right overlaps.
+Create Venn diagrams with counts and list the top 10 genes for the left, middle, and right overlaps. **DONE**
 
 Use only female-filtered PC1 and PC2 genes to plot both male and female samples.
 
 For PCA ellipses, perform unbiased clustering using K-means, and include unknown samples.
 
-Investigate samples 49-1A and 49-1B:
-
-Either use genes from PCA loadings, or
-
-Use the most highly expressed genes.
-
-Explore performing PCA at the spot level instead of slice level.
+Investigate samples 49-1A and 49-1B: Either use genes from PCA loadings, or Use the most highly expressed genes.Explore performing PCA at the spot level instead of slice level.
 
 Sample groupings:
 
