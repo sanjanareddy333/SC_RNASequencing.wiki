@@ -8,7 +8,6 @@ Went through the venn diagrams and female guided analysis
 ## Things I have to do (Sanjana):
 
 Remake scatter plot using female PCs, filter out myo and Hb gene first **(DONE : path for result folder FEMALE_GUIDED_COMBINED_PCA_RESULTS )**
-
 Labels:
 Male triangle
 Instead of control, label WT
@@ -24,7 +23,7 @@ Then use these to do heat maps for the slices.
  
 Me: make a treatment group score based on extremes of Venn diagrams to discriminate between groups.
  
-For the volcan plots: filter out myocardial and hemoglobin genes
+For the volcan plots: filter out myocardial and hemoglobin gene DE anlaysis ( Working)
  
 Clusters vs clusters: Build gene list for each cluster separately:
 -Cluster 4 WT,  REV,  RRAC
