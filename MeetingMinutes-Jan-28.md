@@ -7,7 +7,7 @@ Went through the venn diagrams and female guided analysis
 
 ## Things I have to do (Sanjana):
 
-Remake scatter plot using female PCs, filter out myo and Hb gene first**(DONE) FEMALE_GUIDED_COMBINED_PCA_RESULTS ** 
+Remake scatter plot using female PCs, filter out myo and Hb gene first **(DONE : path for result folder FEMALE_GUIDED_COMBINED_PCA_RESULTS )**
 
 Labels:
 Male triangle
