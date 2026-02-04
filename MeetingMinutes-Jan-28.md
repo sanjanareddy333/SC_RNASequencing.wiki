@@ -21,7 +21,6 @@ RRAC226-> RRAC
 Sanjana: Avg slices for each treatment group and do PCA (females).
 Then use these to do heat maps for the slices.
  
-Me: make a treatment group score based on extremes of Venn diagrams to discriminate between groups.
  
 For the volcan plots: filter out myocardial and hemoglobin gene DE anlaysis ( Working)
  
