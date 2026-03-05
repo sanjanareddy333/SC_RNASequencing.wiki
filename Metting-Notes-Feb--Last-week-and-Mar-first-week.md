@@ -22,5 +22,5 @@ PATH : **/Volumes/rdss_streeterj/A Projects/AAA REVERSA PLAQUE REGRESSION VISIUM
 **4)Zeno Verification of Risk Ratio calculation**
 ![alt](https://github.com/sanjanareddy333/SC_RNASequencing/blob/main/Outlook/Screenshot%202026-03-04%20at%204.11.17%E2%80%AFPM.png)
 
-5) RESUME
+5) RESUME - DONE
 
