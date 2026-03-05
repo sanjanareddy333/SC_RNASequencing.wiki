@@ -9,7 +9,8 @@ Went through the venn diagrams and female guided analysis, EPiC COSMOS,Trinex da
 
 **1)MAlE DE ANALYSIS: DONE**
 
-**/Volumes/rdss_streeterj/A Projects/AAA REVERSA PLAQUE REGRESSION VISIUM/Sanjana/DE_ANALYSIS**
+PATH : **/Volumes/rdss_streeterj/A Projects/AAA REVERSA PLAQUE REGRESSION VISIUM/Sanjana/DE_ANALYSIS**
+
 ![alt](https://github.com/sanjanareddy333/SC_RNASequencing/blob/main/Outlook/Screenshot%202026-03-04%20at%204.13.54%E2%80%AFPM.png)
 
 2)EPIC COSMOS DATA:
