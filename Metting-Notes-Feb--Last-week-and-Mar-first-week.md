@@ -13,7 +13,7 @@ PATH : **/Volumes/rdss_streeterj/A Projects/AAA REVERSA PLAQUE REGRESSION VISIUM
 
 ![alt](https://github.com/sanjanareddy333/SC_RNASequencing/blob/main/Outlook/Screenshot%202026-03-04%20at%204.13.54%E2%80%AFPM.png)
 
-2)EPIC COSMOS DATA:
+2)EPIC COSMOS DATA: DONE with New pooled cohort analysis
 ![alt](https://github.com/sanjanareddy333/SC_RNASequencing/blob/main/Outlook/Screenshot%202026-03-04%20at%204.14.22%E2%80%AFPM.png)
 
 **3)VISIUM MAC/EC/VIC score plan**
